@@ -1,0 +1,10 @@
+{
+    "python-envs.pythonProjects": [
+        {
+            "path": ".",
+            "envManager": "ms-python.python:conda",
+            "packageManager": "ms-python.python:conda"
+        }
+    ],
+    "cmake.sourceDirectory": "D:/plat/INA226/DistanceESP32S3/.pio/libdeps/adafruit_feather_esp32s3_tft/TFT_eSPI"
+}
